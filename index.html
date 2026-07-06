@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Plataforma Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header> 
+        <h3>Desenvolvido por Heloá Pires</h3>
+        <h1>Agrinho 2026</h1>
+        <p>Do Campo à Cidade: Conectando Gerações pela Agricultura Sustentável</p>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <h2>Bem-vindo à nossa Plataforma Digital!</h2>
+            <p>Este espaço foi planejado para conscientizar toda a nossa comunidade escolar sobre a importância de produzir alimentos cuidando do nosso planeta. Navegue, jogue e descubra como pequenas ações protegem o solo, a água e o nosso futuro.</p>
+        </section>
+
+        <section class="grid-features">
+            <div class="card">
+                <h3>🌱 Horta Escolar</h3>
+                <p>Acompanhe o crescimento das nossas hortaliças e aprenda técnicas de compostagem orgânica direta na prática.</p>
+            </div>
+            <div class="card">
+                <h3>💧 Uso da Água</h3>
+                <p>A agricultura sustentável utiliza sistemas inteligentes, como a irrigação por gotejamento, para evitar qualquer desperdício.</p>
+            </div>
+            <div class="card">
+                <h3>🐝 Biodiversidade</h3>
+                <p>Proteger os insetos polinizadores e as matas ciliares garante o equilíbrio que a natureza precisa para produzir.</p>
+            </div>
+        </section>
+
+        <section class="quiz-container">
+            <div class="quiz-header">
+                <h2>🎮 Desafio Solo Vivo</h2>
+                <p>Teste seus conhecimentos sobre a sustentabilidade no campo!</p>
+            </div>
+
+            <div id="quiz-box">
+                <p id="question" style="font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem;">
+                    Qual das seguintes práticas ajuda a proteger o solo contra a erosão e mantém os nutrientes da terra?
+                </p>
+                
+                <div class="options-container">
+                    <button class="btn-option" onclick="checkAnswer(false)">A) Queimar os restos da colheita anterior.</button>
+                    <button class="btn-option" onclick="checkAnswer(true)">B) Fazer a rotação de culturas e o plantio direto.</button>
+                    <button class="btn-option" onclick="checkAnswer(false)">C) Utilizar defensivos químicos em excesso.</button>
+                    <button class="btn-option" onclick="checkAnswer(false)">D) Deixar o solo totalmente descoberto exposto à chuva.</button>
+                </div>
+
+                <div id="quiz-feedback" class="feedback"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Desenvolvido por Heloá & Equipe Escolar | Programa Agrinho 2026 ⭐</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
